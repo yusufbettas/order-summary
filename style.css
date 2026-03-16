@@ -1,0 +1,193 @@
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+
+body{
+  font-family: "Red Hat Display", sans-serif;
+}
+.container{
+    width: 375px;
+    height: 709px;
+    background-color: aqua;
+   position: relative;
+    background-color: #cbd8ff;
+   
+}
+.mobile{
+    width: 327px;
+    height: 567px;
+    background-color:white;
+    position: absolute;
+    top: 71px;
+    left: 24px;
+    border-radius: 20px;
+
+}
+.mobile img{
+        margin-bottom: 32px;
+        width: 100%;
+}
+
+.mobile p{
+            font-weight: 500;
+    width: 263px;
+    height: 75px;
+    margin-inline: auto;
+    text-align: center;
+    font-size: 15px;
+    line-height: 25px;
+    color: #717FA6;
+    margin-bottom: 24px;
+}
+    
+  
+.background-image{
+width: 375px;
+height: 194px;
+
+
+}
+header{
+    display: flex;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 22px;
+    line-height: 100%;
+    margin-bottom: 16px;
+}
+.buy{
+  display: flex;
+    width: 247px;
+    margin-inline: auto;
+    background-color: #F7F9FF;
+    height: 48px;  
+}
+.buy img{
+     width: 48px;
+    height: 48px;
+}
+.buy p{
+    width: 83px;
+    margin-inline: inherit;
+    margin-left: 20px;
+}
+.buy a{
+ display: flex;
+    align-items: center;
+    color: #382AE1;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0px;   
+}
+.border{
+        width: 279px;
+    height: 81px;
+    margin-inline: auto;
+    background-color: #F7F9FF;
+    padding-top: 17px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+.payment{
+   width: 279px;
+   height: 50px; 
+   margin-inline: auto;
+    background-color: #382ae1;
+    display: flex;
+    align-items: anchor-center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+.payment a{
+text-decoration: none;
+    color: white;
+    font-weight: 900;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;    
+}
+.cancel{ 
+       display: flex;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+
+@media(min-width > 768px) {
+.container{
+  width: 1440px;
+}
+.mobile{
+  width: 450px;
+}
+p{
+width:354px;
+}
+.payment{
+width:354px;
+}
+.buy{
+width:354px;
+}
+.border{
+width:354px;
+}
+
+
+
+}
